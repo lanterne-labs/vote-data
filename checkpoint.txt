@@ -1,12 +1,12 @@
 tartuffe.me/vote-log
 23
 j67I9vkOy1phwHvkrOzD6W1F5nDUazOBOCBmey7Ikxs=
-index 3621
-time 1795919845
+index 3622
+time 1795920445
 registry 1 0 0x128e74cf6f8b2a56a6eeadb0426b35b3ad48f77e73e0b6103f40d89f48a2d221
 registry 2 1 0x11c905f101c7b753f9a45d2b8925b563a09d7d3d3d02754e28b3f5bed974f1ce
 registry 3 1 0x22b13d4b5b46bfa4a92c918ec89bbb287701c512b52e5d7ab9fd1ae606c01caa
 registry 4 2 0x2ffa8dd1d7f545079b95c87eb14794418d177790de06e184af44385dbf22d5a7
-mirror 1b2be9af0b6bb637dc57becec7c51f276dd15bd2:3620
+mirror 67f6aadf21f1dd5b15c94ef3e88a423f288fca91:3621
 
-— tartuffe.me/vote-log BY1fIe07hRYSa6ZvAZS0ePI6yA+amv1kINwPhbhhvqwcyVLOw/Nx91Tg7EHj2lMRKBa8DQOUBdGSGEnk9oz/C0hG/Qw=
+— tartuffe.me/vote-log BY1fIcblbIBDhtc/9PqbMRXJ31QyST6B+5NdbFCuaeGjJ/6uk3qRPH6SVwaBZ6GPb6S4Hotcv3pItNwOCdxCqgP5IgA=
